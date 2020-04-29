@@ -1,5 +1,5 @@
 # 打开设置
-![settings](https://sm.ms/image/Nj34oZfKUebOslu)
+![image.png](https://i.loli.net/2020/04/29/Nj34oZfKUebOslu.png)
 
 # 选择扩展
 
