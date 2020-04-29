@@ -1,1 +1,1 @@
-Welcome to the grace-note wiki!
+- https://github.com/grace-note/grace-note/wiki/%E5%BC%80%E5%90%AFFocus-Mode
