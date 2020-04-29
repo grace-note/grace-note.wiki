@@ -1,1 +1,1 @@
-- https://github.com/grace-note/grace-note/wiki/%E5%BC%80%E5%90%AFFocus-Mode
+- [开启Focus Mode](https://github.com/grace-note/grace-note/wiki/%E5%BC%80%E5%90%AFFocus-Mode)
