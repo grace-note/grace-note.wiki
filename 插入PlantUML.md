@@ -1,4 +1,4 @@
-# 插入plantUML
+# 插入PlantUML
 ## 呼出插入block弹窗
 1. windows：`alt+/`
 2. mac: `cmd+/`
